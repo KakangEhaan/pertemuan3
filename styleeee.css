@@ -1,0 +1,52 @@
+/* Gaya Global */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+/* Header */
+#header {
+    background-color: navy;
+    padding: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Container */
+.container {
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* Profil */
+.profil {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.profil img {
+   width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Galeri */
+.galeri {
+   display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 90%;
+}
+
+.kartu-aktivitas {
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 25%;
+    box-sizing: border-box;
+}
